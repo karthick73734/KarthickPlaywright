@@ -1,0 +1,262 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-user-with-correct-email-and-password;login-user-with-correct-email-and-password",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Login User With correct email and password",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user hits the url",
+            "match": {
+              "location": "tests\\steps\\Registration.steps.ts:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6245505199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 5,
+            "name": "the home page is displayed",
+            "match": {
+              "location": "tests\\steps\\Registration.steps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 113551400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "the user clicks on \" Signup / Login\" button",
+            "match": {
+              "location": "tests\\steps\\Registration.steps.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1689859799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "the user verifies the \"Login to your account\" is visible",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "User enter with correct \"email\" and \"password\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "the user \"login\" button",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "the user verifies the \"Logged in as username\" is visible",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "the user Clicks 'Delete Account' button",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "the user verifies the \"ACCOUNT DELETED!\" is visible",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "closes the browser",
+            "match": {
+              "location": "tests\\steps\\Registration.steps.ts:16"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-user-with-correct-email-and-password",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login User With correct email and password",
+    "tags": [],
+    "uri": "tests\\features\\Login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "this-feature-file-is-to-validate-the-register-user-functionality;validate-register-user",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Validate register user",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user hits the url",
+            "match": {
+              "location": "tests\\steps\\Registration.steps.ts:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7825068900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 5,
+            "name": "the home page is displayed",
+            "match": {
+              "location": "tests\\steps\\Registration.steps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 45584399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "the user clicks on \" Signup / Login\" button",
+            "match": {
+              "location": "tests\\steps\\Registration.steps.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1988107499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "the user verifies the text \"New User Signup!\" is visible",
+            "match": {
+              "location": "tests\\steps\\Registration.steps.ts:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 66698899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "the user enters the username and password",
+            "match": {
+              "location": "tests\\steps\\Registration.steps.ts:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 95279200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "the user clicks on Signup button",
+            "match": {
+              "location": "tests\\steps\\Registration.steps.ts:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1909393899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "the user verifies the text \"Enter Account Information\" is visible",
+            "match": {
+              "location": "tests\\steps\\Registration.steps.ts:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 97854500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "closes the browser",
+            "match": {
+              "location": "tests\\steps\\Registration.steps.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 46381099
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "this-feature-file-is-to-validate-the-register-user-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "This feature file is to validate the register user functionality",
+    "tags": [],
+    "uri": "tests\\features\\registeruser.feature"
+  }
+]
